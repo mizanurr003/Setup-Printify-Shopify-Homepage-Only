@@ -1,0 +1,1 @@
+# Setup-Printify-Shopify-Homepage-Only
