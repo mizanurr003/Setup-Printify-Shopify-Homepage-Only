@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Brand – Shopify Homepage Demo</title>
+
+ <!-- Main CSS -->
+ <link rel="stylesheet" type="text/css" href="css/style.css">
+ 
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Roastery&Co</span>
+      </div>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="#collection">Shop</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#story">About</a>
+        <a href="#subscribe">Subscribe</a>
+        <a href="#newsletter" class="cta">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Slider (8 banners) -->
+  <section class="hero" aria-label="Featured Coffees">
+    <div class="slides" id="slider" data-autoplay="true" data-interval="5000">
+      <!-- Replace src with your 8 banner URLs uploaded to Shopify Files -->
+      <div class="slide active"><img src="https://images.unsplash.com/photo-1461988625982-7e46a099bf4f?q=80&w=2000&auto=format&fit=crop" alt="Signature espresso blend" /><div class="hero-caption"><div class="caption-card"><h1>Small‑Batch. Big Flavor.</h1><p>Hand‑roasted coffee for everyday ritual.</p><a class="btn" href="#collection">Shop Now</a></div></div></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=2000&auto=format&fit=crop" alt="Pour over morning scene" /><div class="hero-caption"><div class="caption-card"><h1>Roasted Weekly</h1><p>Fresh drops. Limited lots. No compromises.</p><a class="btn" href="#collection">Shop Now</a></div></div></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1485809017208-9db2acb4a0aa?q=80&w=2000&auto=format&fit=crop" alt="Iced coffee on table" /><div class="hero-caption"><div class="caption-card"><h1>Cold Brew Ready</h1><p>Bold, smooth and chocolatey profiles.</p><a class="btn" href="#collection">Shop Now</a></div></div></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2000&auto=format&fit=crop" alt="Latte art close-up" /><div class="hero-caption"><div class="caption-card"><h1>Barista Approved</h1><p>Dialed in for espresso and filter.</p><a class="btn" href="#collection">Shop Now</a></div></div></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1507133750040-4a8f57021524?q=80&w=2000&auto=format&fit=crop" alt="Coffee farm cherries" /><div class="hero-caption"><div class="caption-card"><h1>Traceable Origins</h1><p>Ethically sourced. Seasonally selected.</p><a class="btn" href="#collection">Shop Now</a></div></div></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1502462041640-b3d7e50d0660?q=80&w=2000&auto=format&fit=crop" alt="Brew gear collection" /><div class="hero-caption"><div class="caption-card"><h1>Brew Your Way</h1><p>Beans tuned for your method.</p><a class="btn" href="#collection">Shop Now</a></div></div></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1503481766315-7a586b20f66f?q=80&w=2000&auto=format&fit=crop" alt="Minimal coffee packaging" /><div class="hero-caption"><div class="caption-card"><h1>Minimal, Premium</h1><p>Design‑forward packaging meets craft roasting.</p><a class="btn" href="#collection">Shop Now</a></div></div></div>
+      <div class="slide"><img src="https://images.unsplash.com/photo-1519947486511-46149fa0a254?q=80&w=2000&auto=format&fit=crop" alt="Coffee beans in roaster" /><div class="hero-caption"><div class="caption-card"><h1>Roasted to Order</h1><p>Peak freshness delivered to your door.</p><a class="btn" href="#collection">Shop Now</a></div></div></div>
+
+      <!-- Arrows -->
+      <div class="arrows" aria-hidden="true">
+        <button class="arrow" id="prev" aria-label="Previous slide">‹</button>
+        <button class="arrow" id="next" aria-label="Next slide">›</button>
+      </div>
+
+      <!-- Dots -->
+      <div class="dots" id="dots" aria-label="Slide navigation" role="tablist"></div>
+    </div>
+  </section>
+
+  <!-- All Coffee Collection (GIFs) -->
+  <section id="collection">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>All Coffee Collection</h2>
+          <div class="section-sub">Explore all 8 coffees – tap to view details.</div>
+        </div>
+        <a class="section-cta" href="#">View all products →</a>
+      </div>
+
+      <div class="grid g8">
+        <!-- Replace these GIF placeholders with your 8 GIF files -->
+        <article class="gifcard">
+          <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGpvMW9zaWZibnk3ZTVkNGo1cnR6YjJiaXViOG1hNDE5Z3IyeDQyeCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tPn3xVb5G0g3ZNS/giphy.gif" alt="Light Roast" />
+          <div class="meta"><span>Light Roast</span><span class="price">$14</span></div>
+        </article>
+        <article class="gifcard">
+          <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDVsdXpmN2QxcXphbWdyNG95cGgyc3JiZHo5d2p6amx6cG9vejJ2NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o6fJ1BM7QJ5l8p8ys/giphy.gif" alt="Medium Roast" />
+          <div class="meta"><span>House Blend</span><span class="price">$16</span></div>
+        </article>
+        <article class="gifcard">
+          <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnR1dG5rN2ZrbWpsN3VsNm43Y2RzM2kzZXR5eGJ1Nmcxb2x1Y2w5diZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7TKxohYt3bF1H0LC/giphy.gif" alt="Dark Roast" />
+          <div class="meta"><span>Dark Roast</span><span class="price">$17</span></div>
+        </article>
+        <article class="gifcard">
+          <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHRoYnI1MTE4aXcxZ2FmNmRzMHlnemlqYTB2eDg1bDc5b3p3MnhuMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l4pTfx2qLszoacZTG/giphy.gif" alt="Espresso" />
+          <div class="meta"><span>Espresso</span><span class="price">$18</span></div>
+        </article>
+        <article class="gifcard">
+          <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzFqNmN4ZmJ1eWdxbzhmc2xkZ2VwNmxpN2h0bWF2bTRuZm1wNDNuciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26Ff0EoJ8Vf5p7S7y/giphy.gif" alt="Decaf" />
+          <div class="meta"><span>Decaf</span><span class="price">$15</span></div>
+        </article>
+        <article class="gifcard">
+          <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmpyYmZzMnl0bzNreXl4eXg5a2N4eDdxYzF2cHh5M3Jyam1oZ2d1cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7btQ9v7GvZ1WJkGQ/giphy.gif" alt="Single Origin" />
+          <div class="meta"><span>Single Origin</span><span class="price">$19</span></div>
+        </article>
+        <article class="gifcard">
+          <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHk1eTFwY3Ryb3FuNmY1d2xpM3Npank1NXR1eTRjYzJlNXRtYWtoNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0HU5Q9cL8j9KqZLa/giphy.gif" alt="Cold Brew" />
+          <div class="meta"><span>Cold Brew</span><span class="price">$16</span></div>
+        </article>
+        <article class="gifcard">
+          <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2hzNHJteXA5am1icyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26FmQ4KxiGd6sJf4I/giphy.gif" alt="Sampler" />
+          <div class="meta"><span>Sampler Box</span><span class="price">$29</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bestsellers -->
+  <section id="bestsellers">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Bestsellers</h2>
+          <div class="section-sub">Our community favorites – can’t go wrong.</div>
+        </div>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=1500&auto=format&fit=crop" alt="House Blend" />
+          <div class="content">
+            <span class="pill">Balanced</span>
+            <h3>House Blend</h3>
+            <p class="muted">Chocolate • Caramel • Nuts</p>
+            <div class="spacer"></div>
+            <a class="btn" href="#">Add to Cart</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1500&auto=format&fit=crop" alt="Espresso Roast" />
+          <div class="content">
+            <span class="pill">Bold</span>
+            <h3>Espresso Roast</h3>
+            <p class="muted">Dark Chocolate • Molasses • Low Acid</p>
+            <div class="spacer"></div>
+            <a class="btn" href="#">Add to Cart</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485809017208-9db2acb4a0aa?q=80&w=1500&auto=format&fit=crop" alt="Cold Brew Blend" />
+          <div class="content">
+            <span class="pill">Smooth</span>
+            <h3>Cold Brew Blend</h3>
+            <p class="muted">Cocoa • Toffee • Silky</p>
+            <div class="spacer"></div>
+            <a class="btn" href="#">Add to Cart</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Story -->
+  <section id="story">
+    <div class="container story">
+      <div class="box">
+        <h2>Our Story</h2>
+        <p class="muted">Short text block about your premium, small‑batch coffee brand. Share your roasting philosophy, sourcing values and what makes your cups memorable. You can replace this with your own copy later.</p>
+        <a class="btn" href="#">Learn More</a>
+      </div>
+      <img style="width:100%; border-radius: var(--radius); border: 1px solid rgba(255,255,255,.06); box-shadow: var(--shadow); height: 100%; object-fit: cover;" src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?q=80&w=1600&auto=format&fit=crop" alt="Roastery scene" />
+    </div>
+  </section>
+
+  <!-- Subscription Callout -->
+  <section id="subscribe" class="sub-cta">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Subscribe & Save</h2>
+          <div class="section-sub">Fresh Roasts → Delivered Monthly → Save Money</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">STEP 1</div><h3>Pick Your Coffee</h3><p class="muted">Choose any of our blends or single origins.</p></div>
+        <div class="step"><div class="num">STEP 2</div><h3>Set Your Schedule</h3><p class="muted">Every 2/4 weeks or monthly – you decide.</p></div>
+        <div class="step"><div class="num">STEP 3</div><h3>Enjoy & Save</h3><p class="muted">Subscribers save up to 15% every delivery.</p></div>
+      </div>
+      <a class="btn" href="#">Start Subscription</a>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section id="newsletter">
+    <div class="container">
+      <div class="newsletter">
+        <h2 class="center">Get 10% off your first bag</h2>
+        <p class="center muted">Join our newsletter for early drops, brew tips and special offers.</p>
+        <form class="form" onsubmit="event.preventDefault(); alert('Thanks for subscribing! (Connect to Shopify Email/Klaviyo)');">
+          <input type="email" placeholder="Enter your email" required />
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <div class="brand" style="margin-bottom:8px"><span class="dot"></span><span>Roastery&Co</span></div>
+        <div class="muted">© <span id="year"></span> Roastery&Co. All rights reserved.</div>
+      </div>
+      <div style="display:grid; gap:12px; justify-items:end;">
+        <nav class="links" aria-label="Footer">
+          <a href="#collection">Shop</a>
+          <a href="#story">About</a>
+          <a href="#">FAQ</a>
+          <a href="#">Contact</a>
+          <a href="#">Policies</a>
+        </nav>
+        <div class="social" aria-label="Social links">
+          <a class="icon" href="#" aria-label="Instagram">⌾</a>
+          <a class="icon" href="#" aria-label="Facebook">f</a>
+          <a class="icon" href="#" aria-label="TikTok">♪</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple slider logic (auto-rotates every 5s, with arrows and dots)
+    const slider = document.getElementById('slider');
+    const slides = Array.from(slider.querySelectorAll('.slide'));
+    const dotsWrap = document.getElementById('dots');
+    const prev = document.getElementById('prev');
+    const next = document.getElementById('next');
+
+    let index = 0;
+    let interval = null;
+
+    function go(i){
+      index = (i + slides.length) % slides.length;
+      slides.forEach((s, n)=> s.classList.toggle('active', n === index));
+      dotsWrap.querySelectorAll('.dotbtn').forEach((d, n)=> d.classList.toggle('active', n === index));
+    }
+
+    // dots
+    slides.forEach((_, i)=>{
+      const b = document.createElement('button');
+      b.className = 'dotbtn' + (i===0 ? ' active' : '');
+      b.setAttribute('aria-label', `Go to slide ${i+1}`);
+      b.addEventListener('click', ()=>{ go(i); resetAutoplay(); });
+      dotsWrap.appendChild(b);
+    });
+
+    prev.addEventListener('click', ()=>{ go(index-1); resetAutoplay(); });
+    next.addEventListener('click', ()=>{ go(index+1); resetAutoplay(); });
+
+    function startAutoplay(){
+      if(slider.dataset.autoplay !== 'false'){
+        interval = setInterval(()=> go(index+1), parseInt(slider.dataset.interval || '5000', 10));
+      }
+    }
+    function stopAutoplay(){ if(interval){ clearInterval(interval); interval = null; } }
+    function resetAutoplay(){ stopAutoplay(); startAutoplay(); }
+
+    slider.addEventListener('mouseenter', stopAutoplay);
+    slider.addEventListener('mouseleave', startAutoplay);
+
+    startAutoplay();
+  </script>
+</body>
+</html>
